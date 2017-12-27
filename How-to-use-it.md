@@ -1,3 +1,5 @@
+## 1. Map new shortcode
+
 To add your shortcode to the Visual Composer content elements list, vc_map() function should be called with an array of special attributes describing your shortcode. $params Associative array holds instructions for Visual Composer and is used in "mapping" process. In params array we have only one element as array with list of params.
 
 ```
@@ -42,3 +44,4 @@ vc_map( array(
 ) );
 
 ```
+## 2. Custom css
