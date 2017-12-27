@@ -1,4 +1,6 @@
-This code will help you make custom css for Visual Composer shortcodes. It can be used to avoid using inline styles and do it the proper WP way. You'll parse params and generate custom css for each marked param. After that will be created unique class to target only one shortcode of all instances. After that shortcode info and map params will separate just map params that have 'shortcode_element' and get param value. At the end custom css for that param for this instance of shortcode will be generated.
+This code will help you make custom css for Visual Composer shortcodes. It can be used to avoid using inline styles and do it the proper WP way. 
+
+You'll parse params and generate custom css for each marked param. After that will be created unique class to target only one shortcode of all instances. After that shortcode info and map params will separate just map params that have 'shortcode_element' and get param value. At the end custom css for that param for this instance of shortcode will be generated.
 
 ```
 /**
