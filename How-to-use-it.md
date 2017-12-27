@@ -2,6 +2,8 @@
 
 To add your shortcode to the Visual Composer content elements list, vc_map() function should be called with an array of special attributes describing your shortcode. $params Associative array holds instructions for Visual Composer and is used in "mapping" process. In params array we have only one element as array with list of params.
 
+When defining form_fields array, each value must have defined key that will be used for widget name and id. Also you will be able to retrieve admin configuration values on frontend via the same key.
+
 ```
 <?php
 /*
@@ -17,7 +19,7 @@ vc_map( array(
     "icon" =>  plugins_url('assets/icon.png', __FILE__),
     "params" => array(
         array(
-            "type" => "colorpicker",
+            "type" => "colorpicker", // Required
             "class" => "",
             "heading" => esc_html__( "Overlay background", "text-domain" ),
             "param_name" => "overlay_background",
@@ -25,7 +27,7 @@ vc_map( array(
             "description" => esc_html__( "Choose background color for overlay.", "text-domain" )
         ),
         array(
-            "type" => "colorpicker",
+            "type" => "colorpicker", // Required
             "class" => "",
             "heading" => esc_html__( "Text color", "text-domain" ),
             "param_name" => "text_color",
@@ -33,7 +35,7 @@ vc_map( array(
             "description" => esc_html__( "Choose text color for name.", "text-domain" )
         ),        
         array(
-            "type" => "colorpicker",
+            "type" => "colorpicker", // Required
             "class" => "",
             "heading" => esc_html__( "Hover text color", "text-domain" ),
             "param_name" => "text_color_hov",
